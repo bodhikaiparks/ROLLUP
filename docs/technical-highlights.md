@@ -15,5 +15,8 @@ A language model proposes supported criteria and labels assumptions before the u
 ## Privacy-preserving public data
 Individual-level owner records were eliminated from the hosted release after aggregate counts were computed. Result equivalence was checked between the research database and the sanitized public release.
 
+## Deterministic ownership-network layout
+Reported ownership is bipartite (organizational owner to provider PAC), so the diagram uses a pure, deterministic layout: owners in offset rows around the provider PACs, orthogonal routing and one summary label per owner. It opens on immediate relationships and expands on demand. Geometry tests verify that nodes and labels never overlap. This is in the latest private build.
+
 ## Performance
 An optimization replaced repeated full-universe evaluations on single-provider pages with targeted evaluation while preserving the original screening semantics. The reported local rehearsal served 25 concurrent visitors without unexpected failures at one application and one database vCPU. This is a measured local result, not a production capacity guarantee.

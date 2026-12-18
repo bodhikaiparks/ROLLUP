@@ -14,6 +14,13 @@
 ## Text assistant
 In the public build, the optional text assistant is a limited, rule-based matcher, not live AI. The video shows genuine live AI in a private environment; its validation can reject malformed or unsupported output and is not infallible. On a 32-case holdout set, written and committed before its single run, it scored 20/32. That is a result on hand-written cases, not a measure of general accuracy. Every interpretation is shown to the user and must be approved before it runs. The manual criteria builder is the primary path.
 
+The checks on drafted briefs and comparisons are pattern- and citation-based, not comprehensive semantic validation. For example, they cannot tell "none reported" from "none exists", so a statement that turns missing data into a negative finding can still pass. In the filmed comparison, one displayed statement said PAC-level signals "show no" shared equity owner where the source says "none reported".
+
+## Ownership diagram
+- The redesigned diagram shown in the network screenshot and video is in the latest private build, not yet in the deployed demo.
+- When every connection is shown, relationship lines to different provider PACs share a horizontal channel; the exact owner-to-PAC pairs are clear on hover and in the relationship table.
+- Fully expanded large networks render small on a phone; the zoom buttons and the table remain available.
+
 ## Security and operations
 - The system has not had an independent penetration test or an independent accessibility audit. The checks described here are engineering checks. Real-device and manual accessibility acceptance remained open in the final report.
 - Per-visitor rate limits are kept in one process, so the deployment runs exactly one replica.

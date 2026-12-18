@@ -14,14 +14,18 @@ ROLLUP combines four public CMS datasets covering **11,522 Medicare home health 
 
 [Watch the narrated ROLLUP demo (MP4, 56 seconds)](demo/ROLLUP-LinkedIn-Narrated.mp4)
 
-The recording shows genuine AI-assisted thesis interpretation and research brief generation in a private environment. The public-demo build disables paid AI. Waiting periods have been shortened; recorded thesis and brief responses took approximately 4 and 26 seconds. The comparison draft failed validation in this take, so the application displayed deterministic comparison notes instead. Examples are public-record research subjects, not vetted acquisition opportunities.
+The recording shows three genuine AI-assisted steps in a private, AI-enabled build: Claude Sonnet interprets a one-sentence investment thesis into reviewable criteria, Claude Opus drafts a sourced research brief, and Claude Opus drafts comparison notes for three agencies. Every drafted statement must cite source facts, and the application checks each one before display. In the comparison, it withheld three statements that failed those checks and showed the other 15.
+
+Waiting periods have been shortened. The real response times were about 4 seconds for the thesis, 26 seconds for the brief and 32 seconds for the comparison. The comparison and the ownership-network scenes were re-recorded separately from the rest of the walkthrough and edited in at the same points, so the timing is unchanged; one narration line now describes the comparison draft. The network scene shows the redesigned diagram from the latest private build and made no AI calls.
+
+The deployed public demo disables paid AI. Examples are public-record research subjects, not vetted acquisition opportunities.
 
 ## What it does
 
 - **Thesis builder:** translates an investment thesis into structured, reviewable criteria for geography, historical financials, quality and reported ownership.
 - **Market explorer:** shows matches, needs-review cases and exclusions with criterion-level reasons and CSV export.
 - **Provider profiles:** examines dated source facts and research claims with reporting scope and evidence.
-- **Ownership network:** visualizes reported organizational relationships without inferring control.
+- **Ownership network:** visualizes reported organizational relationships without inferring control. It opens on the selected provider's immediate relationships, expands deeper connections on demand, and keeps a full table alternative.
 - **Comparison and workspace:** compares up to three providers without ranking and saves research notes locally in the browser.
 
 | Market explorer | Thesis builder |
@@ -32,7 +36,7 @@ The recording shows genuine AI-assisted thesis interpretation and research brief
 
 ## Engineering
 
-**Built on real data and validated through nearly 700 automated tests.**
+**Built on real data.** The deployed release was validated by nearly 700 automated tests (689). The latest private build passes 865.
 
 - Deterministic PostgreSQL evaluation separates AI interpretation from screening results.
 - Source lineage and versioned rules support reproducibility.
@@ -52,7 +56,7 @@ The recording shows genuine AI-assisted thesis interpretation and research brief
 - [Known limitations](docs/limitations.md)
 - [Security](SECURITY.md)
 
-Screenshots were captured before the final chart-accessibility patch. The local regression results documented here were reported for the subsequent release candidate. The video demonstrates a private AI-enabled build, not the deployed public-demo configuration.
+Most screenshots were captured before the final chart-accessibility patch; the local regression results for that release are in the test summary. The ownership-network screenshot shows the redesigned diagram from the latest private build, which is not yet in the deployed demo. The video demonstrates a private AI-enabled build, not the deployed public-demo configuration.
 
 ## Data and limitations
 
